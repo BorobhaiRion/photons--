@@ -1,0 +1,8 @@
+# Source photo masters are kept locally for future edits.
+# They are not required to build or deploy the website.
+source/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
