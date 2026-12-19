@@ -3,33 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rion Khan - Cats</title>
-    <meta name="description" content="A collection of cat photographs by Rion Khan">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script>document.documentElement.classList.add("js");</script>
+    <title>Cats — Rion Khan</title>
+    <meta name="description" content="Feline Frames: portraits of stray and pet cats around Dhaka, photographed by Rion Khan.">
+    <link rel="canonical" href="https://ggbororbhai.netlify.app/pages/cat.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Rion Khan Photography">
+    <meta property="og:title" content="Cats — Rion Khan">
+    <meta property="og:description" content="Feline Frames: portraits of stray and pet cats around Dhaka, photographed by Rion Khan.">
+    <meta property="og:url" content="https://ggbororbhai.netlify.app/pages/cat.html">
+    <meta property="og:image" content="https://ggbororbhai.netlify.app/assets/images/og/cat.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cats — Rion Khan">
+    <meta name="twitter:description" content="Feline Frames: portraits of stray and pet cats around Dhaka, photographed by Rion Khan.">
+    <meta name="twitter:image" content="https://ggbororbhai.netlify.app/assets/images/og/cat.jpg">
     <meta name="author" content="Rion Khan">
     <meta name="keywords" content="Project, Cats, Photography, Rion Khan">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9T1GT9RXZY"></script>
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-9T1GT9RXZY');
-    </script>
     <link rel="stylesheet" type="text/css" href="../assets/css/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="preload" href="../assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/cormorant-garamond-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" href="../favicon.ico" sizes="48x48">
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
 </head>
 <body>
-    <header class="insideprojheader header-has-bg header-bg-cat">
+    <header class="insideprojheader header-has-bg">
+        <picture class="hero-media">
+            <source type="image/avif" srcset="../assets/images/cat/opt/header-800.avif 800w, ../assets/images/cat/opt/header-1200.avif 1200w, ../assets/images/cat/opt/header-1600.avif 1600w, ../assets/images/cat/opt/header-2000.avif 2000w" sizes="(max-aspect-ratio: 108/100) 108vh, 100vw">
+            <img fetchpriority="high" src="../assets/images/cat/header.jpg" width="2200" height="1467" alt="">
+        </picture>
         <nav class="containerlinkbox" id="navbar">
             <div class="linkbox">
+                <a class="nav-brand" href="../index.html" aria-label="Rion Khan, home">_rion_khan_</a>
                 <a class="title" href="../index.html"> HOME </a>
                 <a class="title active" href="projects.html"> PROJECTS </a>
                 <div class="spacer"></div>
                 <a class="title" href="about.html"> ABOUT </a>
                 <a class="title" href="contact.html">CONTACT</a>
+                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-label">Menu</span><span class="nav-toggle-icon" aria-hidden="true"></span></button>
             </div>
         </nav>
         <div class="projheadertitlecont">
@@ -54,7 +69,10 @@
     <section>
         <div class="ipsmaincontainervert">
             <div class="ipscontainerver1">
-                <img loading="lazy" src="../assets/images/cat/IMG_0232.jpg" alt="Cat 1" width="2000" height="1333" decoding="async">
+                <picture style="--lqip: url(data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JZwAAXAYYKGLMCuPXYAD+9CNSz4NSbDSNqdaf+/n1P5jFFkQEPUMeF6AUAA==)">
+                    <source type="image/avif" srcset="../assets/images/cat/opt/IMG_0232-800.avif 800w, ../assets/images/cat/opt/IMG_0232-1200.avif 1200w, ../assets/images/cat/opt/IMG_0232-1600.avif 1600w, ../assets/images/cat/opt/IMG_0232-2000.avif 2000w" sizes="(max-width: 1310px) 90vw, 1180px">
+                    <img loading="lazy" src="../assets/images/cat/IMG_0232.jpg" alt="A white cat walking along a dark path" width="2000" height="1333" decoding="async">
+                </picture>
             </div>
             <div class="ipscontainerver2">
                 <h3 class="esclnumb">The Watcher</h3>
@@ -63,7 +81,10 @@
         </div>
         <div class="ipsmaincontainervert">
             <div class="ipscontainerver1">
-                <img loading="lazy" src="../assets/images/cat/IMG_1033.jpg" alt="Cat 2" width="1333" height="2000" decoding="async">
+                <picture style="--lqip: url(data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgMYdbzqX6BTmVDAJzKq9dAAD+8NRVAQRNzsH5yIkB5Z9As4jVtevknNA9pLKQh7AlIJFCVImIeTkx5Rz6S9poMQKqj8ppwAYubuukbimnTCOo2i+liaAqI3iIAHmrNSQ/omWrz459noXAYr+uhbIbX8Ss5/B2p1bN8k/hbiM0gAA=)">
+                    <source type="image/avif" srcset="../assets/images/cat/opt/IMG_1033-800.avif 800w, ../assets/images/cat/opt/IMG_1033-1200.avif 1200w, ../assets/images/cat/opt/IMG_1033-1333.avif 1333w" sizes="(max-width: 1310px) 90vw, 1180px">
+                    <img loading="lazy" src="../assets/images/cat/IMG_1033.jpg" alt="A woman holding a ginger-and-white kitten" width="1333" height="2000" decoding="async">
+                </picture>
             </div>
         </div>
         <div class="ipslastesclustext">
@@ -72,10 +93,16 @@
         </div>
         <div class="ipsverticalcontainer">
             <div class="ipsverticalcontainertop">
-                <img loading="lazy" src="../assets/images/cat/IMG_3685.jpg" alt="Cat 4" width="2000" height="1333" decoding="async">
+                <picture style="--lqip: url(data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwCw7CBUKqeODb9T0zqgAAD+6iHu4HsHWxNMMLkRbp7dUDBrLTpnraTpq//Oavr0u+NEr2PeDuaq/0xVui58VyyMWY7zzrCgDGDHhMoumLBpX0PmJ+xntD7Cr4jQMzpCmv6kJst7GbpKc7D/6xzQhXzbqz68eZcE55RegjlVAAAA)">
+                    <source type="image/avif" srcset="../assets/images/cat/opt/IMG_3685-800.avif 800w, ../assets/images/cat/opt/IMG_3685-1200.avif 1200w, ../assets/images/cat/opt/IMG_3685-1600.avif 1600w, ../assets/images/cat/opt/IMG_3685-2000.avif 2000w" sizes="(max-width: 956px) 90vw, 860px">
+                    <img loading="lazy" src="../assets/images/cat/IMG_3685.jpg" alt="A ginger cat lounging on a bed by a window" width="2000" height="1333" decoding="async">
+                </picture>
             </div>
             <div class="ipsverticalcontainerbottom">
-                <img loading="lazy" src="../assets/images/cat/IMG_4368.jpg" alt="Cat 5" width="1333" height="2000" decoding="async">
+                <picture style="--lqip: url(data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JYgCdMoADKl7UGUI3kaT5gyltAAD+8rCXemDevNDIKFg61e2plzY9+wRUABRloHz//WWsRW/55HPkO+t9PpEcu9SoFTbJvvdCmDIzNpJGQMcxFv5XXSQRRLmSz3/Vl4I+yPdlte0WmkpV8J2SYpBllkvkIzA0qalSOblURPUGxhFRUDdPkIQembFBJbeTKhAgAA==)">
+                    <source type="image/avif" srcset="../assets/images/cat/opt/IMG_4368-800.avif 800w, ../assets/images/cat/opt/IMG_4368-1200.avif 1200w, ../assets/images/cat/opt/IMG_4368-1333.avif 1333w" sizes="(max-width: 956px) 90vw, 860px">
+                    <img loading="lazy" src="../assets/images/cat/IMG_4368.jpg" alt="A ginger cat in a patterned sweater in a sunlit corridor" width="1333" height="2000" decoding="async">
+                </picture>
             </div>
         </div>
         <div class="ipslastesclustext">
@@ -83,6 +110,18 @@
             <p class="escltext">There's something profound in the way a cat looks at you — <strong>as if seeing right through</strong>. These photographs attempt to capture that silent conversation between <strong>the observer and the observed</strong>.</p>
         </div>
     </section>
+    <div class="proj-pager" role="navigation" aria-label="More projects">
+        <a class="proj-pager-link proj-pager-prev" href="aiub.html" rel="prev">
+            <span class="proj-pager-label"><span aria-hidden="true">&larr;</span> Previous</span>
+            <span class="proj-pager-title">AIUB</span>
+        </a>
+        <a class="proj-pager-link proj-pager-all" href="projects.html">All projects</a>
+        <a class="proj-pager-link proj-pager-next" href="color.html" rel="next">
+            <span class="proj-pager-label">Next <span aria-hidden="true">&rarr;</span></span>
+            <span class="proj-pager-title">Colors</span>
+        </a>
+    </div>
+
     <footer>
         <div class="footer-top">
             <div class="footer-social">
@@ -101,18 +140,23 @@
             </div>
         </div>
         <div class="footer-cards">
-            <a href="aiub.html" class="footer-card">
-                <div class="footer-card-inner footer-card-bg-aiub">
-                    <p class="footer-card-title"><i>AIUB</i></p>
-                </div>
-            </a>
             <a href="color.html" class="footer-card">
                 <div class="footer-card-inner footer-card-bg-color">
                     <p class="footer-card-title">Colors</p>
                 </div>
             </a>
+            <a href="ieee.html" class="footer-card">
+                <div class="footer-card-inner footer-card-bg-ieee">
+                    <p class="footer-card-title">IEEE</p>
+                </div>
+            </a>
+            <a href="esclusioni.html" class="footer-card">
+                <div class="footer-card-inner footer-card-bg-portraits">
+                    <p class="footer-card-title">Portraits</p>
+                </div>
+            </a>
         </div>
-        <div class="footer-copyright">©2024 RION KHAN</div>
+        <div class="footer-copyright">©2026 RION KHAN</div>
     </footer>
     <script src="../assets/js/script.js" type="text/javascript"></script>
 </body>

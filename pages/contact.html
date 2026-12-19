@@ -3,42 +3,51 @@
     <head>
         <meta charset="UTF-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>RION KHAN  - Contact</title>
-        <meta name="description" content="Photos by rion khan">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+        <script>document.documentElement.classList.add("js");</script>
+        <title>Contact — Rion Khan</title>
+        <meta name="description" content="Get in touch with Rion Khan for portraits, event coverage and photography in Dhaka, Bangladesh.">
+        <link rel="canonical" href="https://ggbororbhai.netlify.app/pages/contact.html">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Rion Khan Photography">
+        <meta property="og:title" content="Contact — Rion Khan">
+        <meta property="og:description" content="Get in touch with Rion Khan for portraits, event coverage and photography in Dhaka, Bangladesh.">
+        <meta property="og:url" content="https://ggbororbhai.netlify.app/pages/contact.html">
+        <meta property="og:image" content="https://ggbororbhai.netlify.app/assets/images/og/contact.jpg">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Contact — Rion Khan">
+        <meta name="twitter:description" content="Get in touch with Rion Khan for portraits, event coverage and photography in Dhaka, Bangladesh.">
+        <meta name="twitter:image" content="https://ggbororbhai.netlify.app/assets/images/og/contact.jpg">
         <meta name="author" content="Rion Khan">
 
-        <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9T1GT9RXZY"></script>
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-9T1GT9RXZY');
-    </script>
        
     <!-- CSS -->
     <link rel="stylesheet" type="text/css" href="../assets/css/style.css">
-    <!-- Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Hero image preload -->
-    <link rel="preload" as="image" href="../assets/images/site/gg.jpg">
+    <link rel="preload" href="../assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
     <!-- Favicon -->
-    <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="icon" href="../favicon.ico" sizes="48x48">
+        <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+        <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
     </head>
     <body>
 
         <header class="contactheader">
+            <picture class="hero-media">
+                <source type="image/avif" srcset="../assets/images/site/opt/gg-800.avif 800w, ../assets/images/site/opt/gg-1200.avif 1200w, ../assets/images/site/opt/gg-1600.avif 1600w, ../assets/images/site/opt/gg-2000.avif 2000w" sizes="(max-aspect-ratio: 133/100) 133vh, 100vw">
+                <img fetchpriority="high" src="../assets/images/site/gg.jpg" width="2200" height="1650" alt="">
+            </picture>
             <nav class="containerlinkbox" id="navbar">
                 <div class="linkbox">
+                    <a class="nav-brand" href="../index.html" aria-label="Rion Khan, home">_rion_khan_</a>
                     <a class="title" href="../index.html"> HOME </a>
                     <a class="title" href="projects.html"> PROJECTS </a>
                     <div class="spacer"></div>
                     <a class="title" href="about.html"> ABOUT </a>
-                    <a class="title active" href="contact.html">CONTACT</a> 
+                    <a class="title active" href="contact.html">CONTACT</a>
+                    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-label">Menu</span><span class="nav-toggle-icon" aria-hidden="true"></span></button>
                 </div>
             </nav> 
 
@@ -71,19 +80,24 @@
         </div>
 
         <div class="footer-cards">
-            <a href="cat.html" class="footer-card">
-                <div class="footer-card-inner footer-card-bg-cat">
-                    <p class="footer-card-title"><i>Cats</i></p>
+            <a href="esclusioni.html" class="footer-card">
+                <div class="footer-card-inner footer-card-bg-portraits">
+                    <p class="footer-card-title">Portraits</p>
                 </div>
             </a>
-            <a href="aiub.html" class="footer-card">
-                <div class="footer-card-inner footer-card-bg-aiub">
-                    <p class="footer-card-title">AIUB</p>
+            <a href="cat.html" class="footer-card">
+                <div class="footer-card-inner footer-card-bg-cat">
+                    <p class="footer-card-title">Cats</p>
+                </div>
+            </a>
+            <a href="color.html" class="footer-card">
+                <div class="footer-card-inner footer-card-bg-color">
+                    <p class="footer-card-title">Colors</p>
                 </div>
             </a>
         </div>
 
-        <div class="footer-copyright">©2024 RION KHAN</div>
+        <div class="footer-copyright">©2026 RION KHAN</div>
     </footer>
 
     <script src="../assets/js/script.js" type="text/javascript"></script>

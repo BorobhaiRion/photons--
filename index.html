@@ -3,43 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <script>document.documentElement.classList.add("js");</script>
     <title>Rion Khan — Photography Portfolio</title>
     <meta name="description" content="Photography portfolio of MD Foize Khan Rion — portraits, events, IEEE photojournalism, and documentary work.">
+    <link rel="canonical" href="https://ggbororbhai.netlify.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Rion Khan Photography">
+    <meta property="og:title" content="Rion Khan — Photography Portfolio">
+    <meta property="og:description" content="Photography portfolio of MD Foize Khan Rion — portraits, events, IEEE photojournalism, and documentary work.">
+    <meta property="og:url" content="https://ggbororbhai.netlify.app/">
+    <meta property="og:image" content="https://ggbororbhai.netlify.app/assets/images/og/index.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rion Khan — Photography Portfolio">
+    <meta name="twitter:description" content="Photography portfolio of MD Foize Khan Rion — portraits, events, IEEE photojournalism, and documentary work.">
+    <meta name="twitter:image" content="https://ggbororbhai.netlify.app/assets/images/og/index.jpg">
     <meta name="author" content="MD Foize Khan Rion">
     <meta name="keywords" content="Rion Khan, Foize Khan Rion, photography portfolio, portraits, documentary, IEEE, photojournalism">
 
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9T1GT9RXZY"></script>
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-9T1GT9RXZY');
-    </script>
-
     <!-- CSS -->
     <link rel="stylesheet" type="text/css" href="assets/css/style.css">
-    <!-- Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Hero image preload -->
-    <link rel="preload" as="image" href="assets/images/site/cover.jpg">
+    <link rel="preload" href="assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
     <!-- Favicon -->
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 </head>
 <body>
-    <div class="scroll-progress" aria-hidden="true"></div>
     <header class="homeheader">
+        <picture class="hero-media">
+            <source type="image/avif" srcset="assets/images/site/opt/cover-800.avif 800w, assets/images/site/opt/cover-1200.avif 1200w, assets/images/site/opt/cover-1600.avif 1600w, assets/images/site/opt/cover-2000.avif 2000w" sizes="(max-aspect-ratio: 100/100) 100vh, 100vw">
+            <img fetchpriority="high" src="assets/images/site/cover.jpg" width="2200" height="2200" alt="">
+        </picture>
         <nav class="containerlinkbox" id="navbar">
             <div class="linkbox">
+                <a class="nav-brand" href="index.html" aria-label="Rion Khan, home">_rion_khan_</a>
                 <a class="title active" href="index.html"> HOME </a>
                 <a class="title" href="pages/projects.html"> PROJECTS </a>
                 <div class="spacer"></div>
                 <a class="title" href="pages/about.html"> ABOUT </a>
                 <a class="title" href="pages/contact.html">CONTACT</a>
+                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span class="nav-toggle-label">Menu</span><span class="nav-toggle-icon" aria-hidden="true"></span></button>
             </div>
         </nav>
 
@@ -61,188 +68,371 @@
 
         <div class="gallery-chapter">
             <div class="gallery-divider" data-reveal aria-hidden="true"></div>
+            <div class="chapter-head">
+                <span class="chapter-num" aria-hidden="true">I</span>
+                <h3 class="chapter-title">Small Joys</h3>
+                <span class="chapter-count" aria-hidden="true"><b>01</b> / 15</span>
+            </div>
             <div class="portfoliocontainer">
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/01.jpg" srcset="assets/images/portfolio/small/01.jpg 900w, assets/images/portfolio/01.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JaQAASaybDtLE58qdoAAA/sFo5X99YuSlHHSYuYDCBOMuaHZG5DWc0t18/nHLZEdNcrp1v/+PTE8rA/XPn5X6CL7Ieh29EUY/bOhPQLQM6Tiv+CRmJlpeOAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/01-800.avif 800w, assets/images/portfolio/opt/01-1200.avif 1200w, assets/images/portfolio/opt/01-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/01.jpg" width="1600" height="1067" alt="A white cat asleep beside a teacup" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/02.jpg" srcset="assets/images/portfolio/small/02.jpg 900w, assets/images/portfolio/02.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYABAAPu1iqU2ppaQiMAgBMB2JaQAAWrBlXY4xq6TZCBB5AAD9Eru2bWZBYZPzhoJdynTJvf/ieuWVttvnYXT4yvcVozyUkTkx0y/bxLnlr+bFmDMqyIi7E6KYwB6AAAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/02-800.avif 800w, assets/images/portfolio/opt/02-1200.avif 1200w, assets/images/portfolio/opt/02-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/02.jpg" width="1600" height="1067" alt="A dog lying on its back on paving stones, looking at the camera" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/03.jpg" srcset="assets/images/portfolio/small/03.jpg 900w, assets/images/portfolio/03.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1061" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JaQAATq7aOuBv75li4ssAAP7PfktoY5bnDeesGEdL9K9YJXyc7KOdnNw1GNrRNdqmkbXftKyLdT8AyjBT38uavaM4v2M4NFtRnowC3QIAZszBJfd9EONLFgvCNqLfLSm6vmSjTlmTQ+ec86GTm8S1zDUH/JdATAAAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/03-800.avif 800w, assets/images/portfolio/opt/03-1200.avif 1200w, assets/images/portfolio/opt/03-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/03.jpg" width="1600" height="1061" alt="A woman in a black abaya walking through a cloud of smoke past a white car" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/04.jpg" srcset="assets/images/portfolio/small/04.jpg 600w, assets/images/portfolio/04.jpg 1066w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1066" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYwAAQy+01vOQeqo+pz2AAP7du3/Tq8f9hlLg+7R2ArJDIEhf0fT2UD6O9zLYIMI9Pyj36EIwmqNcYCUz0/D2iRlWHKzLVo094vw+OJIT+YR9oTOC7WXWAGpRg3ajHAaeAAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/04-800.avif 800w, assets/images/portfolio/opt/04-1066.avif 1066w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/04.jpg" width="1066" height="1600" alt="A couple standing at a lakeside railing, framed by trees" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/05.jpg" srcset="assets/images/portfolio/small/05.jpg 900w, assets/images/portfolio/05.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JaQAAWvfJL2GeTYc3QptgAP55Oadpcvr0+IwOaBXKtR+6lVsBNt+USMXxg2G31sQBvvrAPAwxPX4llIkmoQLM1rjRFnTeFWX9HkaVS0VLHzEfMIOeidk8ZuC/CgqVtqSUK/TwAAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/05-800.avif 800w, assets/images/portfolio/opt/05-1200.avif 1200w, assets/images/portfolio/opt/05-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/05.jpg" width="1600" height="1067" alt="A long-haired white cat dozing beside a cup" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/06.jpg" srcset="assets/images/portfolio/small/06.jpg 900w, assets/images/portfolio/06.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACwBQCdASoYABgAPu1oqU+ppiOiKA1RMB2JQBjIMaQOFw+j+TWBE7mQhfw5ZgoKu1feZK26mAAA/u9gqg0A9G/Vq41vfmYiipwhkueLCbJuq8KJyP8tUGniZ+lZpi30mYrL9UMeKskD3+dm1xpgY7gHPaMrFxeE3eLqGhTngPhDZ7ld7BJF/cCehKxx9kNNgZjrylPIJFAsXD7tfF2nSf4vqz+OvtuiltKMMpFgG53YCJWL7fokXPViY80Aw/Rf+mJ7GHegAAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/06-800.avif 800w, assets/images/portfolio/opt/06-1200.avif 1200w, assets/images/portfolio/opt/06-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/06.jpg" width="1600" height="1600" alt="Graduates in gowns leaving a campus building on convocation day" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/07.jpg" srcset="assets/images/portfolio/small/07.jpg 900w, assets/images/portfolio/07.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADQBACdASoYABgAPu1urlIppiQiqAgBMB2JbAC7ABEI4xwm8urw4tzpvzGoXJ/k4AD+7pk+NO4xoyl3k/ZGicu3hAfkzQdtudM8ivDs6uFrY7vz0S9gonpJrFfnvSAQc+DLdjyQgEXC02n8V6QvzLZU33y79zsSuUaB67WQEJpohKatVSYXdzZBYUo/yM9X2yHTjfpNwPBqTmIAtjgPY5bnyLIvzfHlm8GIkpqgyXRId7vwjS0MAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/07-800.avif 800w, assets/images/portfolio/opt/07-1200.avif 1200w, assets/images/portfolio/opt/07-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/07.jpg" width="1600" height="1600" alt="A silhouette with a raised hand under blue concert lights" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/08.jpg" srcset="assets/images/portfolio/small/08.jpg 900w, assets/images/portfolio/08.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JaQAD5JocKf7EaQZgQ68fYAD+3LkmklUFm4UDHItZpgxltfJjfM9KvMb8ufUhEc8HKBou9Ukj8BsDohTAnxEBFvo8M1P2nBipN3fCPZPOifEzTao8mXKMuzZ5+XCn+D/Yq4w6HF6pB3qdKYqVXCJKZrZHE2OAi5U/FmHnDRqAcww0vSoC+1+rSyhfxTmdBCwEAAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/08-800.avif 800w, assets/images/portfolio/opt/08-1200.avif 1200w, assets/images/portfolio/opt/08-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/08.jpg" width="1600" height="1067" alt="Looking up through the branches of an old tree, in black and white" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/09.jpg" srcset="assets/images/portfolio/small/09.jpg 900w, assets/images/portfolio/09.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQAwCdASoYABAAPu1orU2ppqSiMAgBMB2JZgCdACy1A0O+a1mAAP7wQeSeIDrJnBwHCW9YRK8IsOnvGmnVSeRDjbpq8io8WfJ7Pp8CTCGtqMQ9FHhg5VClRlJ6jrIWCgI8IMA4C9Y8g0zy0BR3AxV7sL3e4ejLppUUU0AA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/09-800.avif 800w, assets/images/portfolio/opt/09-1200.avif 1200w, assets/images/portfolio/opt/09-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/09.jpg" width="1600" height="1067" alt="A child in a red dress swinging through dappled shade" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/10.jpg" srcset="assets/images/portfolio/small/10.jpg 900w, assets/images/portfolio/10.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1036" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JZQAASaJEj+8BC5gzvJAA/tmk/T+LhLNPXC4oDEu0qEh8f56TOgH68RgDykO8srJhzwK5uPHbgl7pW2VteDv4L4n7JDCmgAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/10-800.avif 800w, assets/images/portfolio/opt/10-1200.avif 1200w, assets/images/portfolio/opt/10-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/10.jpg" width="1600" height="1036" alt="A boy laughing as he swims in green water" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/11.jpg" srcset="assets/images/portfolio/small/11.jpg 900w, assets/images/portfolio/11.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQARQAJFXptW4RwcKv0w0AD+u7mQBUIj3v7ixuLoEe+qDVpqyJeXaBMNSkj/r9AyrVWnGJQeraSYQ4Y0Sz6i/OJI3f2BiK8dTwD78UoN3/+jecLHf3CB1h3KgV8E2gDvP6D0OAAAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/11-800.avif 800w, assets/images/portfolio/opt/11-1200.avif 1200w, assets/images/portfolio/opt/11-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/11.jpg" width="1600" height="1067" alt="A diver splashing into the water" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/12.jpg" srcset="assets/images/portfolio/small/12.jpg 900w, assets/images/portfolio/12.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1066" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABwAwCdASoYABAAPu1orU6ppiSiMAgBMB2JQBOgDSwrlSE6WAAA/v2eHt/5W7U1PovuY75E8fB2ZMMHdRoZXZhyrxruwlSj9eM3X2lHAPc+CImX/O+rQ8vsroKGQd/ElsFX1q8oxNdAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/12-800.avif 800w, assets/images/portfolio/opt/12-1200.avif 1200w, assets/images/portfolio/opt/12-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/12.jpg" width="1600" height="1066" alt="A boy smiling up from the water, arms spread" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/13.jpg" srcset="assets/images/portfolio/small/13.jpg 900w, assets/images/portfolio/13.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JQBfnA9IhPJhXOVmd9IgYAP7cuG5uh04OAS/AhgbvAKBq1VSL7AKfmX7hrAAWh0NWJgnQq3lcwo4mvrgblx3JajfugGCZooV5kgDMx3zYMeY9uGAuXKebXvDfAAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/13-800.avif 800w, assets/images/portfolio/opt/13-1200.avif 1200w, assets/images/portfolio/opt/13-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/13.jpg" width="1600" height="1067" alt="Spectators watching an evening football match from a covered stand" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/14.jpg" srcset="assets/images/portfolio/small/14.jpg 900w, assets/images/portfolio/14.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQAALfIMWc+Q2+Ai0KAoAAP7Njq8fpCVKPTcxsLCWp+0k3K3VcuzwX73+q2q8a05AmCf++eSphV5JNjSIk9eMs7OeLhvp7UYtFUwrLC6Ja0IswAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/14-800.avif 800w, assets/images/portfolio/opt/14-1200.avif 1200w, assets/images/portfolio/opt/14-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/14.jpg" width="1600" height="1067" alt="Players chasing the ball in a floodlit football match" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/15.jpg" srcset="assets/images/portfolio/small/15.jpg 900w, assets/images/portfolio/15.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
-        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JaQAAW+q05G8pEZUsrXiMAP7u3Bvu51tdmu258/Wbt72poNpoSbTbjFSrAH8AlFqthlkkjGJ/X6Ra6aTiat1TFu/EOF9cC688/TWJev+tIs2jZ7KAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/15-800.avif 800w, assets/images/portfolio/opt/15-1200.avif 1200w, assets/images/portfolio/opt/15-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/15.jpg" width="1600" height="1067" alt="A crowd gathered beneath a lit canopy at night, in black and white" loading="lazy" decoding="async">
+                </picture>
+            </div>
+            </div>
         </div>
 
         <div class="gallery-chapter">
             <div class="gallery-divider" data-reveal aria-hidden="true"></div>
+            <div class="chapter-head">
+                <span class="chapter-num" aria-hidden="true">II</span>
+                <h3 class="chapter-title">Streets &amp; Strays</h3>
+                <span class="chapter-count" aria-hidden="true"><b>01</b> / 16</span>
+            </div>
             <div class="portfoliocontainer">
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/16.jpg" srcset="assets/images/portfolio/small/16.jpg 900w, assets/images/portfolio/16.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwDKABe0LfSqWcVp32vnEAD+von7jX0P4qB8rIN5ATU9dLJ9aHZpOBhoFOupyGvOnrZTvSnFuButdCerLIdTjwJxsiJgvctTUbTDpq6/xeRr7XL9D35D4x/43SLIWJdsJehaw5qSXVKbFq2Ijw/6UiTonxgaf4Q5rkAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/16-800.avif 800w, assets/images/portfolio/opt/16-1200.avif 1200w, assets/images/portfolio/opt/16-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/16.jpg" width="1600" height="1067" alt="A river seen through overhanging branches" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/17.jpg" srcset="assets/images/portfolio/small/17.jpg 900w, assets/images/portfolio/17.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADQAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JYwAATC6Xg3E+FD9YHoAA37hjMf7LoDykpbVyv81ZOS6S6MfU42R3onev8jIcRi4mJHYHPiue/zt+YwQ1B6/FVBWv2VRTdoEyReidG1WHVgx5CxtOgjwtzdOIk+8qqmA/HMbi29uyaIAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/17-800.avif 800w, assets/images/portfolio/opt/17-1200.avif 1200w, assets/images/portfolio/opt/17-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/17.jpg" width="1600" height="1067" alt="A dog resting on a green hedge below an apartment block" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/18.jpg" srcset="assets/images/portfolio/small/18.jpg 900w, assets/images/portfolio/18.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1075" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwBACdASoYABAAPu1kq04ppaQiMAgBMB2JbACdMoR8r6TTAAJtsliaurlrchu9cAAA/u7ZP9fs435RaEC/X0j6DJr0LyxKIhydheiHMufco2ehco3oeUxu5LA0ONAF5CG4ppFW2qCeY89oJPhQAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/18-800.avif 800w, assets/images/portfolio/opt/18-1200.avif 1200w, assets/images/portfolio/opt/18-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/18.jpg" width="1600" height="1075" alt="A tabby cat against a wall painted blue and yellow" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/19.jpg" srcset="assets/images/portfolio/small/19.jpg 900w, assets/images/portfolio/19.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOmUAzgA0yTNfyaucInskXsqzQAAP7o8PhwKDpBY/l389KIeoXn9MkP0n/C9pCmlsBa4LRJKZmcEDPd7rx+Hj/urrEcdRO2iS4VuuGb0dNJi3edw+v165kPSFiefSymS20oWhFwrXgXHuGRcAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/19-800.avif 800w, assets/images/portfolio/opt/19-1200.avif 1200w, assets/images/portfolio/opt/19-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/19.jpg" width="1600" height="1067" alt="A man sitting alone in an empty waiting hall, sunlight at the far door" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/20.jpg" srcset="assets/images/portfolio/small/20.jpg 900w, assets/images/portfolio/20.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1040" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JagCdMoADP5H8Lxo6j0gbMUYvsAD+2NiZCTlFrP2UBW6c8mT5C2XOm1jqf+2mlVSfiU1IsEGWaSXbPypd1O2s8wC3ofhQuiit4DZGWtoIObZDpPiFVGCuv12rIGMVb+i5tbTE42FETF0WtuII4cFeM8qd070ltBBJmfEWuX9pJI4j6RCJbDYSiY47QAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/20-800.avif 800w, assets/images/portfolio/opt/20-1200.avif 1200w, assets/images/portfolio/opt/20-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/20.jpg" width="1600" height="1040" alt="A rickshaw puller reading a newspaper" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/21.jpg" srcset="assets/images/portfolio/small/21.jpg 900w, assets/images/portfolio/21.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgC7ABS6qZID1Ls9MU72CAD+zYZAK4vd3fisWV/52BaTcaz0soNsK5b9VPGUur48gV1FY5GeL3zUlnTvpiUAr7I8UCq6t12ocj/0wfQ3Ask/1ZMdGozMUAldDB+cnY0WIT+tBSOTQwNAeAm3KGGu4KPs6AAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/21-800.avif 800w, assets/images/portfolio/opt/21-1200.avif 1200w, assets/images/portfolio/opt/21-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/21.jpg" width="1600" height="1067" alt="Motorcyclists passing a painted wall beneath half-built towers" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/22.jpg" srcset="assets/images/portfolio/small/22.jpg 900w, assets/images/portfolio/22.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JaQAAYfDqDZJsgilC98GoHgAA/rdzYpHFp2/Pvr8hvhvSGx4AAD345Oon44cktwYESp4Hn36DMuwX9nm1myHS25TrxBt0ul6LFP75P/n3Rju9NzrH+0eKy2AQKSUmpB+qb7VVtrTSf+63+fmQFclzDiVy5yxKodzAtgAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/22-800.avif 800w, assets/images/portfolio/opt/22-1200.avif 1200w, assets/images/portfolio/opt/22-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/22.jpg" width="1600" height="1067" alt="A student at a computer behind sunlit window blinds, in black and white" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/23.jpg" srcset="assets/images/portfolio/small/23.jpg 900w, assets/images/portfolio/23.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACwBACdASoYABAAPu1iqU2ppaQiMAgBMB2JagCdMoMlsn/AbTZwAPeUwwtM4OIAAPa6MKJ75/xXVDAnjahJvAxuGvmMQVISsXsIeHvuyJCqknzuPwkt86Pdrq2tL+wPy8Jeygr5Lifd+ztAvaFKkVkp2LM59i8tvyijQgEUq4LX/r78Hse90g74nL7sVSQSAAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/23-800.avif 800w, assets/images/portfolio/opt/23-1200.avif 1200w, assets/images/portfolio/opt/23-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/23.jpg" width="1600" height="1067" alt="A dog lying in a green field under a summer sky" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/24.jpg" srcset="assets/images/portfolio/small/24.jpg 900w, assets/images/portfolio/24.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoYABAAPu1iqU2ppaQiMAgBMB2JQAALg27nKiZs6Sh2P77QIAD+6NDsxgTAnwhzvcIRr9eeqVrEjrlXisS2WbfMq9/M/nvbZnoJz2M5v3lQaSsiSlfI4huhOemmmFddQzk0jhN52j7yckCiCNBT21QGoBAE5iCzouuDQKSvFwAAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/24-800.avif 800w, assets/images/portfolio/opt/24-1200.avif 1200w, assets/images/portfolio/opt/24-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/24.jpg" width="1600" height="1067" alt="Tall trees in a quiet forest" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/25.jpg" srcset="assets/images/portfolio/small/25.jpg 600w, assets/images/portfolio/25.jpg 1067w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1067" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQAAIZfaa3nJHyVeejcAA/t27f9Orx/2GUuD7tHYCskMjDnMGqa4HO5jGTFfa6e5txRuxrlsapD71f8wqnp+HtEwf8mVKsA0eohhN7lpjeVI3GPFlf6FBO5EcxWWRpCZseHnwAAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/25-800.avif 800w, assets/images/portfolio/opt/25-1067.avif 1067w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/25.jpg" width="1067" height="1600" alt="A couple at a lakeside railing, framed by leaves" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/26.jpg" srcset="assets/images/portfolio/small/26.jpg 900w, assets/images/portfolio/26.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAADwBQCdASoYABgAPu1wsFIppiSiqAgBMB2JZACACG/JAwMFC7a0sjpe1spm4rpfcGuQrpOOgWla0AD+6UQJSxTHqB1nBs5spbMSElljJvDLxf4Hh8YQx0bL0HqhfdaQO+ZMb1CEexVb/V8gxqH/8A2Ge4Z78uzFddmVUzHWvVo0w80P6W+cKjEkUGtKo37PBeiJRd8LTpovvRrdYe3tcHW56qjFt+0zzZxHohnsztdvJeIsKneFCMkdfbLm7AvOD0CTCROOaSHDPTR0rcrxMUD93zA8UAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/26-800.avif 800w, assets/images/portfolio/opt/26-1200.avif 1200w, assets/images/portfolio/opt/26-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/26.jpg" width="1600" height="1600" alt="Koi carp swimming over blue and green tiles" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/27.jpg" srcset="assets/images/portfolio/small/27.jpg 900w, assets/images/portfolio/27.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgC7ACIfV6Ti+tVhwzzDAAD+44dx/nSAOlMfUGOXDEe4Dbj7oTB+qqRMXEReb3UXVLAnA6NfTHgOeLjiUXwm6qQGQQS/BMTbhTWDLCDVKzKyqsxrxo9OEjG5bCpe9I4NYiftxG5bwAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/27-800.avif 800w, assets/images/portfolio/opt/27-1200.avif 1200w, assets/images/portfolio/opt/27-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/27.jpg" width="1600" height="1067" alt="A concert crowd lit pink and purple" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/28.jpg" srcset="assets/images/portfolio/small/28.jpg 900w, assets/images/portfolio/28.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoADgoQIuhhDTM4kkm3ZgAD+fKfMIdzWxGbqlMPd9n3gzMObd3985n6RjexjxdfzYmmrX3CwsGzL6WC8zeIgd1UcLZ0lBpbpwSFNBI2BQMUSsSMPzxqD9ls3vqVhxAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/28-800.avif 800w, assets/images/portfolio/opt/28-1200.avif 1200w, assets/images/portfolio/opt/28-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/28.jpg" width="1600" height="1067" alt="A concert crowd bathed in red light" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/29.jpg" srcset="assets/images/portfolio/small/29.jpg 900w, assets/images/portfolio/29.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCw7Yv+33ehzk5GqNbIW0xnEAD+7Fg4ZBm23LTWGJxUszxqj4MLqU7NXTUyiz7XxlNF8wN2khCj7arWQkjMFiXgKBw2fmSMI0BmkLgt8iSm8ozCmvvT++4S05Gs/G2WuOL+WrKxOTpVxM8JA9K9yrh0wKiZXLSHL7H8DcMl4xVj6qZ7PLG59nli2AAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/29-800.avif 800w, assets/images/portfolio/opt/29-1200.avif 1200w, assets/images/portfolio/opt/29-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/29.jpg" width="1600" height="1067" alt="A child in a red dress on a swing in the shade" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/30.jpg" srcset="assets/images/portfolio/small/30.jpg 900w, assets/images/portfolio/30.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOmUAFI2/xSmoQgQLgA/v3dEfz3CUM5wX15ju7O0RMC/pgQN0V86SPtY9sGmqttMPwAwz4ZhytFZMuiOT24TCf1KdCcgRD6apUmkwADi8AA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/30-800.avif 800w, assets/images/portfolio/opt/30-1200.avif 1200w, assets/images/portfolio/opt/30-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/30.jpg" width="1600" height="1067" alt="A boy laughing in dark water" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/31.jpg" srcset="assets/images/portfolio/small/31.jpg 900w, assets/images/portfolio/31.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
-        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQAALfSH7qDxeMfGAAP7o2eMpFc7iWPQtA50YLnA9kjP3N3tKbq2EmqP1vOIKwH1blLhDJTglv/kQWz7/XWAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/31-800.avif 800w, assets/images/portfolio/opt/31-1200.avif 1200w, assets/images/portfolio/opt/31-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/31.jpg" width="1600" height="1067" alt="Two boys playing football on the grass at dusk" loading="lazy" decoding="async">
+                </picture>
+            </div>
+            </div>
         </div>
 
         <div class="gallery-chapter">
             <div class="gallery-divider" data-reveal aria-hidden="true"></div>
+            <div class="chapter-head">
+                <span class="chapter-num" aria-hidden="true">III</span>
+                <h3 class="chapter-title">After Dusk</h3>
+                <span class="chapter-count" aria-hidden="true"><b>01</b> / 25</span>
+            </div>
             <div class="portfoliocontainer">
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/32.jpg" srcset="assets/images/portfolio/small/32.jpg 600w, assets/images/portfolio/32.jpg 1067w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1067" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQAALcKdAyto0cGi4nMoAAP70Kes+hd+/dUsYl4CHDZPutuUFruv+0jL6VQZR8GL5pfP0sXR98NB7qrDViUiVviUm39m2aRlgxzf54gLAIwu/I1I8VMsH5khKktm7jGoeXsi5cWl7ogAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/32-800.avif 800w, assets/images/portfolio/opt/32-1067.avif 1067w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/32.jpg" width="1067" height="1600" alt="A black cat sitting on a tiled path at night" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/34.jpg" srcset="assets/images/portfolio/small/34.jpg 900w, assets/images/portfolio/34.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1001" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoYAA8APu1iqU2ppaOiMAgBMB2JYgCw7B5GNdKC5PIkzhaCoAD+2nOfVm28QQ/EzcBMDZ/Pbjs275+H4/2q5XKfhEeuWuM4ojoqarLuWCVCNrWAm1cFnAOZqGjJyCggyHDm2yDM904U5ewuo0UAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/34-800.avif 800w, assets/images/portfolio/opt/34-1200.avif 1200w, assets/images/portfolio/opt/34-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/34.jpg" width="1600" height="1001" alt="Clouds over the city skyline at sunset" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/35.jpg" srcset="assets/images/portfolio/small/35.jpg 675w, assets/images/portfolio/35.jpg 1200w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1200" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABQBACdASoSABgAPu1mqk8ppaOiKA1RMB2JQBdgAkc80Tc69rlCcOCbNSuwAP7iC8hIcSw7K1+qa1PsqBnM3giUHw6rEo0+WfqPFiMLG+0fvA9CrfsPHAr7mj1uFY0XUM5yEum3JxeLPHjRR4hopYc0ReOE7evFbaACmtSaQeISwEeoMrmtZJ1gl/B3jxk+K1qEe0iOuC/wehaNX0F2ogcgAAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/35-800.avif 800w, assets/images/portfolio/opt/35-1200.avif 1200w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/35.jpg" width="1200" height="1600" alt="A bird perched on a wire against a warm evening sky" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/36.jpg" srcset="assets/images/portfolio/small/36.jpg 601w, assets/images/portfolio/36.jpg 1068w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1068" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdL1yVhsi7dZFBgUCRUDN1gAD+zvGu85HlrEIQoSNEf3QoixvxXUapgY6dwWs0FHbZW66/1lxglcKvho9p4lbQQndVzkh0rLF6ZGUP/Ykf1HACQLjMfVK/zZzGHUuqhkljEyIpsr6tJmQ6mz5TNG7aAAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/36-800.avif 800w, assets/images/portfolio/opt/36-1068.avif 1068w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/36.jpg" width="1068" height="1600" alt="A woman in a headscarf smiling beside yellow blossoms" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/37.jpg" srcset="assets/images/portfolio/small/37.jpg 900w, assets/images/portfolio/37.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQBYdg3CQFsuUL4wv27XQAP4nkJ/BzXYsYWMiWzpUKBNOX2tPEzrUeBh9sUYZx7hw1aTDV+PBmvSEM46FBVkKiLoImabshnu3UFvV6Ox7UHf1+7tX3vJDyXVku2gXTbpV2PFkyQ8gUxCSVNH5zivFZocAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/37-800.avif 800w, assets/images/portfolio/opt/37-1200.avif 1200w, assets/images/portfolio/opt/37-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/37.jpg" width="1600" height="1067" alt="A man reading outside a bookshop window at night" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/38.jpg" srcset="assets/images/portfolio/small/38.jpg 680w, assets/images/portfolio/38.jpg 1208w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1208" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBQCdASoSABgAPu1mq02ppaQiMAgBMB2JQBdgBDv3khh2e+idTGuqKrcUSRRXjRIAAP7udA1P5EMZaBucpTB7PxkaQL2xnd3XVToPL7/FlYvresEm31zM7qw8NSpaiJTo/sNtZGe0qGf1RPoSsqWhGXf2cZ4TBLK2UsnKZpscdUM4IAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/38-800.avif 800w, assets/images/portfolio/opt/38-1200.avif 1200w, assets/images/portfolio/opt/38-1208.avif 1208w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/38.jpg" width="1208" height="1600" alt="A car&#x27;s headlights on a wet street after rain" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/39.jpg" srcset="assets/images/portfolio/small/39.jpg 900w, assets/images/portfolio/39.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQBACdASoYABAAPu1kqU2ppaQiMAgBMB2JaQAAW+vhHGr0rEUMhkVNAAD+8qDYo9ex8uKXa0cT3SJjXhDYk/AmDTiJrXb8goO7UjAVf+6/nQAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/39-800.avif 800w, assets/images/portfolio/opt/39-1200.avif 1200w, assets/images/portfolio/opt/39-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/39.jpg" width="1600" height="1067" alt="A fairground ride spinning at night, in black and white" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/40.jpg" srcset="assets/images/portfolio/small/40.jpg 900w, assets/images/portfolio/40.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAwAwCdASoYABAAPu1iqk2zpaQiMAgCcB2JZwDImC0HmouAAP7wB1J9ZUbBkWkuT4p7/LtIvQAAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/40-800.avif 800w, assets/images/portfolio/opt/40-1200.avif 1200w, assets/images/portfolio/opt/40-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/40.jpg" width="1600" height="1067" alt="A dark city skyline in haze" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/41.jpg" srcset="assets/images/portfolio/small/41.jpg 900w, assets/images/portfolio/41.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwBACdASoYABgAPu1qrlCppaQiqAqpMB2JaQAALoLfFt7NApjQu3O7IaXLD/Q2OwAA/uwY5Dh3l4Qlk3bNQe0BS2bO35NlYO2X4p6EkACoe+FNnhhbKsDZ2FH7nqNVc0q/HZMoUctm+xpQceFwFu+lr9KXpdEJkcpZ8boGimgDn/b+BMAAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/41-800.avif 800w, assets/images/portfolio/opt/41-1200.avif 1200w, assets/images/portfolio/opt/41-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/41.jpg" width="1600" height="1600" alt="A car park seen from above, in black and white" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/42.jpg" srcset="assets/images/portfolio/small/42.jpg 561w, assets/images/portfolio/42.jpg 997w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="997" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoPABgAPu1kqU2ppaOiMAgBMB2JQBbZBA/+b/W1nP7AAP7zNNqisfNivK3qCk+iuCoLemRwxX8gJ86HmFoK9Vx8hF0lwflvFUIMsWkfk50YTZaQuUf9AAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/42-800.avif 800w, assets/images/portfolio/opt/42-997.avif 997w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/42.jpg" width="997" height="1600" alt="A building edged with blue neon at night" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/43.jpg" srcset="assets/images/portfolio/small/43.jpg 900w, assets/images/portfolio/43.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBQCdASoYABgAPu1qr1AppiSiqAqpMB2JaQAAKf5nbm1/OQbq70nq8390/M/wFOgAAP7w36Bl3lx70igEsE/ZbEdad0kc61t7fxFMuVLIMSheD6Xt5cQGsjyt9298+7MEt83d1mVhEL1aUMV09BGVJSuK3TXPa/QziGjbdXgCQ9qMdmq9UjAZUbEUA2DH/4K2jjGPIO7N6JKd9AAAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/43-800.avif 800w, assets/images/portfolio/opt/43-1200.avif 1200w, assets/images/portfolio/opt/43-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/43.jpg" width="1600" height="1600" alt="Corrugated metal roofs around a sliver of light, in black and white" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/44.jpg" srcset="assets/images/portfolio/small/44.jpg 900w, assets/images/portfolio/44.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JaQAASgTw/aq2GPAdLIAA/VIcj6qQXtxvGT5ByihXjvs78xZsYlnsql1AUoNn72a9/p1hz71tTzOaULWGGamkBjLgjcJTXSWBmneGycHGrxcwNoAMCZva3AAAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/44-800.avif 800w, assets/images/portfolio/opt/44-1200.avif 1200w, assets/images/portfolio/opt/44-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/44.jpg" width="1600" height="1067" alt="A cow grazing among bamboo, in black and white" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/45.jpg" srcset="assets/images/portfolio/small/45.jpg 900w, assets/images/portfolio/45.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwAD5jIe7z3eS8WYTuMvjAAA/ufgazbXZQ6PmifZyP5q4Dq21Nc7cQgN8LMiKYSQf8g91fGms3VRv4AEOY3eyzp49G3WxepPf9H+YNXlH111/z0ydrds4fMCorZN55h1HEj4jNlRJUYqI2VXUry+NjeWghlu4/fsG6sKYPhzJ7EJ7W1lrySReHAAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/45-800.avif 800w, assets/images/portfolio/opt/45-1200.avif 1200w, assets/images/portfolio/opt/45-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/45.jpg" width="1600" height="1067" alt="A motorbike parked on a country road under palm trees" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/46.jpg" srcset="assets/images/portfolio/small/46.jpg 900w, assets/images/portfolio/46.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1200" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABwBQCdASoYABIAPu1qrVCppaQiqAqpMB2JZQDADTuBnPvEXz5e7sVRwolbnOgRc5TFWwEAAP6aOQLkPejOuP4vi+D1ZKeNOQNZVQ2so1LzK7sDtHCU9WbsKv6ezs4NcnPSJ4y5/lwsQc7CviK34ik5L0/ER9qa738u3i4Z2MpGZUnLQca664rg/WsKxTVD3QgWSWTeK15oKNJ8Q6tQGi7tLRKeVj3kq8Z0FVIX7MAAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/46-800.avif 800w, assets/images/portfolio/opt/46-1200.avif 1200w, assets/images/portfolio/opt/46-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/46.jpg" width="1600" height="1200" alt="A bulbul perched on a wooden post" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/47.jpg" srcset="assets/images/portfolio/small/47.jpg 900w, assets/images/portfolio/47.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1068" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JZgCdACHazgTe3z+9H6QAAP7wza03pRFG3XfDq566+wFQMgPVt3YOu21yduogT4hKJEus6R2OACa9djSTitgG71IzbDE6BLwVQ28EzPPPGoAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/47-800.avif 800w, assets/images/portfolio/opt/47-1200.avif 1200w, assets/images/portfolio/opt/47-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/47.jpg" width="1600" height="1068" alt="A photographer behind a camera in red light" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/48.jpg" srcset="assets/images/portfolio/small/48.jpg 600w, assets/images/portfolio/48.jpg 1067w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1067" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwAAVOuiixPdaq1yjFJcsAD+id5cC5xTCxPzameNvOlWZeZtaBjSPU0CTWiXXTXsK3o/L0ucxRKYHOgCILfO3xBb/DbzWCxuSD0SmQy+uO/p/GawNf6GwVliHymbg1tPgAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/48-800.avif 800w, assets/images/portfolio/opt/48-1067.avif 1067w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/48.jpg" width="1067" height="1600" alt="A couple at a lakeside railing seen through trees" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/49.jpg" srcset="assets/images/portfolio/small/49.jpg 900w, assets/images/portfolio/49.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOmUGRt6RY3nVPe5F5WIgkV4AAA/u6Jp6wFaM1/Q96wng4yBFDr8R/wu9zFb2/803nwfOE3eNAk70e2IvDKDhUpGj90rPPxNtylpDCVkKMfvOz7rOWrm7kQ4UQH+LBT/w11X23HzayvXL6CIo1OiqzjmUsftOK3dUMlJiU8RDouTumXUpEWzup8N5YA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/49-800.avif 800w, assets/images/portfolio/opt/49-1200.avif 1200w, assets/images/portfolio/opt/49-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/49.jpg" width="1600" height="1067" alt="Rows of glowing bulbs hanging from a ceiling" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/50.jpg" srcset="assets/images/portfolio/small/50.jpg 900w, assets/images/portfolio/50.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZwAD5GnZtaBPQTVIm/35cGLgAAD+6iJzqiYGxVL3m20e3snqtjMJhEwdoVorbGDjDivsWjmhCeucmGXB5wE2D33V/Uhw4Dbmcb9lOvq4VAb3hMuQbuA6G1Z9n72Wuw87tAF/0X5NcoCAgAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/50-800.avif 800w, assets/images/portfolio/opt/50-1200.avif 1200w, assets/images/portfolio/opt/50-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/50.jpg" width="1600" height="1067" alt="A figure in a beam of light between two hooded silhouettes" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/51.jpg" srcset="assets/images/portfolio/small/51.jpg 900w, assets/images/portfolio/51.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAAAQBgCdASoYABgAPu1ur1KppiQiqAgBMB2JbACdMzLmuYAbzSAqv8DlWetSTS+3bmzvkZ2c/LDdfSgA/vGjPcztzUesxZSM9cr0fZ9Qh3vGAnxNF32xozFiBCqPLF5sqaZuePs0BydiRGxaEiQh9IAkr1Q3nkxdI8C4uCgkOsSeg11n54KyLGqCsF/4GE6/j4O0JIddgIXTNZL40d8gxiC2toZJ90NYfeygkIB9oGp6UBiZr5wxGqtu+v+BDE5vNmLvYWtd+7ayf6/X/r/AekEJWgctNqnoqt6ZeZT9ORLqGW/lBRFIoSZTi3A4DYfq06y/lL38mdIAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/51-800.avif 800w, assets/images/portfolio/opt/51-1200.avif 1200w, assets/images/portfolio/opt/51-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/51.jpg" width="1600" height="1600" alt="A woman in glasses lit by red and blue neon" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/52.jpg" srcset="assets/images/portfolio/small/52.jpg 600w, assets/images/portfolio/52.jpg 1067w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1067" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdMoAlwBi7u7sSY/j9+Q49aQkgAP5yNAdxgUXKIzaG27fLu//MKSVGDB/PjlqTnDXQv15E5ATB2FlzonyH59/xaiFaUpB8FVFDZtM9DbCPQinNL5zPfOqup7PA/+rfe+14117jOXONrTcK/dmtvA8rqLwmzIe7pma5E6ebXaonow4unCLLaFtPhh4uXmC83ftn6HcvXJ1mAAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/52-800.avif 800w, assets/images/portfolio/opt/52-1067.avif 1067w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/52.jpg" width="1067" height="1600" alt="A woman in glasses reading a book among leaves" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/53.jpg" srcset="assets/images/portfolio/small/53.jpg 900w, assets/images/portfolio/53.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JaQAAXcuJ6q7+nvEFgAD+6axENdYpM4F7x3X1JyxirrVprOtQGrPZYTFiIGYiRs+eTIxqhD3+KwNmgYvoMylgAAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/53-800.avif 800w, assets/images/portfolio/opt/53-1200.avif 1200w, assets/images/portfolio/opt/53-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/53.jpg" width="1600" height="1067" alt="A white cat sitting on an empty floor, in black and white" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/54.jpg" srcset="assets/images/portfolio/small/54.jpg 900w, assets/images/portfolio/54.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1067" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoYABAAPu1kqU2ppaQiMAgBMB2JaQAAW+svnjYZU+YAAP70GVGNIsCSbLBvHINzxZg9mZA/16OpKB299+AAAA==)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/54-800.avif 800w, assets/images/portfolio/opt/54-1200.avif 1200w, assets/images/portfolio/opt/54-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/54.jpg" width="1600" height="1067" alt="Machinery hanging from a dark ceiling" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/55.jpg" srcset="assets/images/portfolio/small/55.jpg 856w, assets/images/portfolio/55.jpg 1521w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1521" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBQCdASoXABgAPu1ur1KppiQiqAgBMB2JaQAFFQEHr5xPS51iGoFQO46KCCofFxb4Zl2AAP7lqzqjrKMEzTTvnrNeXlF0uRKyPwjqhCoiBu1xDfcMZK7dK7Cyds9LAMrb86FKoxeKfBScKRAamc1o0PI8LGwBdne0vp/lPvaXami9U3oZYf8Rz3U6L0NvfjdPI5+zvvHoyG3ubSCvR2R7X4JhBCENsxOt/zWHkOyZFcAz7z9Rb9KZ3/kpCjj3Fy7aaJx2VhSvNNt4UEYTyAAA)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/55-800.avif 800w, assets/images/portfolio/opt/55-1200.avif 1200w, assets/images/portfolio/opt/55-1521.avif 1521w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/55.jpg" width="1521" height="1600" alt="A fluffy white cat held in someone&#x27;s arms, in black and white" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/56.jpg" srcset="assets/images/portfolio/small/56.jpg 900w, assets/images/portfolio/56.jpg 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1600" height="1068" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBACdASoYABAAPu1iqk4ppaQiMAgBMB2JZgCdL144AB34xYvVVhBUMAD+gI0NI2Zf2Pjtuv69a0lw8LFDSvzvT7LLhaBnnaF/2ObOWymL+kzXAAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/56-800.avif 800w, assets/images/portfolio/opt/56-1200.avif 1200w, assets/images/portfolio/opt/56-1600.avif 1600w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/56.jpg" width="1600" height="1068" alt="Two tiny figures on the horizon at blue hour" loading="lazy" decoding="async">
+                </picture>
+            </div>
             <div class="portfolioimage" data-reveal>
-                            <img src="assets/images/portfolio/57.jpg" srcset="assets/images/portfolio/small/57.jpg 600w, assets/images/portfolio/57.jpg 1067w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px" width="1067" height="1600" alt="Photography by Rion Khan" loading="lazy" decoding="async">
-                        </div>
-        </div>
+                <picture style="--lqip: url(data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoMYADebl6yqHthBZ6drTuAA/rcJI/Evd6rm631vO1VOqsyXgiX+zrC4FrZt9EY9Oedg7e3SnJDVrcWjy2h9SD+fJJ9FrygTMUFucdAv0sDtnrCeBbdVk13egO4yzC7urcPVqANbApzdkQmhfFiak1mXbiAajvptpV+nOIGfdHjZB78sAAA=)">
+                    <source type="image/avif" srcset="assets/images/portfolio/opt/57-800.avif 800w, assets/images/portfolio/opt/57-1067.avif 1067w" sizes="(max-width: 720px) 100vw, (max-width: 1400px) 50vw, 680px">
+                    <img src="assets/images/portfolio/57.jpg" width="1067" height="1600" alt="A woman in glasses resting her chin on her hand under pink neon" loading="lazy" decoding="async">
+                </picture>
+            </div>
+            </div>
         </div>
     </section>
 
@@ -267,7 +457,7 @@
         <div class="footer-cards">
             <a href="pages/aiub.html" class="footer-card">
                 <div class="footer-card-inner footer-card-bg-aiub">
-                    <p class="footer-card-title"><i>AIUB</i></p>
+                    <p class="footer-card-title">AIUB</p>
                 </div>
             </a>
             <a href="pages/cat.html" class="footer-card">
@@ -282,7 +472,7 @@
             </a>
         </div>
 
-        <div class="footer-copyright">©2024 Rion Khan</div>
+        <div class="footer-copyright">©2026 Rion Khan</div>
     </footer>
 
     <script src="assets/js/script.js" type="text/javascript"></script>

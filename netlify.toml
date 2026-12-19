@@ -1,0 +1,29 @@
+# Netlify settings for this static site (no build step: Netlify serves the repo as is).
+# 404.html at the root is served automatically for any missing page.
+
+# Photos and their AVIF sizes: browsers keep them for 30 days, so repeat visits
+# load instantly. A photo replaced under the same file name can stay cached for
+# up to 30 days in a returning visitor's browser; give a changed photo a new name
+# if it must update at once.
+[[headers]]
+  for = "/assets/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+# Font files never change under the same name.
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    Access-Control-Allow-Origin = "*"
+
+# CSS, JS and HTML keep Netlify's default (always re-checked, so edits show at once).
+
+# Basic security headers for every page.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
